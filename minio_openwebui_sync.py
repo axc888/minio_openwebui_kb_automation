@@ -496,9 +496,9 @@ dag = DAG(
                 description="OpenWebUI API key for authentication",
             ),
             "knowledge_id": Param(
-                "hr_knowledgebase_sync",
+                "398fe5dd-4312-4445-a305-d6d996aa2a2c",
                 type="string",
-                description="Knowledge base ID in OpenWebUI (e.g., hr_knowledgebase_sync)",
+                description="Knowledge base ID in OpenWebUI (e.g., 398fe5dd-4312-4445-a305-d6d996aa2a2c)",
             ),
             
             # Connection Settings
